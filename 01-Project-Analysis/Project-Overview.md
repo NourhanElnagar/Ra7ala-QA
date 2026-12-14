@@ -188,7 +188,7 @@ The following documents will be prepared as part of the QA documentation:
 
 ## 11. Document References
 
-- Backend Repository README
-- Frontend Repository README
+- Backend Repository 
+- Frontend Repository 
 - Ra7ala Business Requirements
 
