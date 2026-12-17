@@ -2,14 +2,17 @@
 
 ## 1. Report Information
 
-  Field              Details
-  ------------------ ----------------------------
-  Project            Ra7ala
-  Document           Test Summary Report
-  Testing Type       Functional and API Testing
-  Prepared By        Nourhan Elnagar
-  Execution Period   Not specified
-  Total Test Cases   60
+| **Field** | **Details** |
+|---|---|
+| Project | Ra7ala |
+| Document | Test Summary Report |
+| Testing Type | Functional and API Testing |
+| Prepared By | Nourhan Elnagar |
+| Execution Period | Not Specified |
+| Total Test Cases | 60 |
+
+---
+
 
 ## 2. Executive Summary
 
@@ -159,9 +162,3 @@ test cases remain Blocked and 13 test cases were Not Executed.
 A retest cycle is recommended after the identified defects are addressed
 and the unavailable features, data, and configurations are ready.
 
-------------------------------------------------------------------------
-
-**Report Note:** This report reflects the execution statuses and
-observations recorded in the Test Execution Report. Execution dates were
-not provided. TC-027 has no assigned Defect ID in the source execution
-data.
