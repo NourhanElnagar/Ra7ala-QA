@@ -1,0 +1,484 @@
+{
+  "info": {
+    "_postman_id": "21159aba-05b2-43e8-b85c-2bc27b13592d",
+    "name": "Ra7ala QA Testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "42647110"
+  },
+  "item": [
+    {
+      "name": "TC-045 - Login with Valid Credentials.",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"emailOrUsername\": \"systemOwner\",\r\n  \"password\": \"Owner123!\",\r\n  \"rememberMe\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5158/api/Auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5158",
+          "path": [
+            "api",
+            "Auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-001 - Submit valid company registration request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "Name",
+              "value": "@@QA@@@",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "usehrN@gmail.com",
+              "type": "text"
+            },
+            {
+              "key": "Phone",
+              "value": "010203040506",
+              "type": "text"
+            },
+            {
+              "key": "Address",
+              "value": "cairo",
+              "type": "text"
+            },
+            {
+              "key": "Description",
+              "value": "welcome",
+              "type": "text"
+            },
+            {
+              "key": "Logo",
+              "type": "file",
+              "src": [
+                "/C:/Users/Nourh/OneDrive/Pictures/Picture1.jpg"
+              ]
+            },
+            {
+              "key": "TaxDocument",
+              "type": "file",
+              "src": [
+                "/C:/Users/Nourh/Downloads/Test Scenarios - Test Scenarios.pdf"
+              ]
+            },
+            {
+              "key": "SuperAdminName",
+              "value": "NQA",
+              "type": "text"
+            },
+            {
+              "key": "SuperAdminEmail",
+              "value": "Nourhaonelnagar3@gmail.com",
+              "type": "text"
+            },
+            {
+              "key": "SuperAdminUserName",
+              "value": "NOU",
+              "type": "text"
+            },
+            {
+              "key": "SuperAdminPhone",
+              "value": "01111111111",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:5158/api/Company",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5158",
+          "path": [
+            "api",
+            "Company"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-046 - Login with Incorrect Password",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"emailOrUsername\": \"karim_superadmin\",\r\n  \"password\": \"SuperAdmin124443!\",\r\n  \"rememberMe\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5158/api/Auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5158",
+          "path": [
+            "api",
+            "Auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-007 – Login as Company Admin",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"emailOrUsername\": \"karim_superadmin\",\r\n  \"password\": \"SuperAdmin123!\",\r\n  \"rememberMe\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5158/api/Auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5158",
+          "path": [
+            "api",
+            "Auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-010 – Disable an Active Company",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_0zhl}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5158/api/Company",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5158",
+          "path": [
+            "api",
+            "Company"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-068- Verify Company Re-registration After Soft Deletion",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "Name",
+              "value": "@@QA@@@",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "usehrN@gmail.com",
+              "type": "text"
+            },
+            {
+              "key": "Phone",
+              "value": "010203040506",
+              "type": "text"
+            },
+            {
+              "key": "Address",
+              "value": "cairo",
+              "type": "text"
+            },
+            {
+              "key": "Description",
+              "value": "welcome",
+              "type": "text"
+            },
+            {
+              "key": "Logo",
+              "type": "file",
+              "src": [
+                "/C:/Users/Nourh/OneDrive/Pictures/Picture1.jpg"
+              ]
+            },
+            {
+              "key": "TaxDocument",
+              "type": "file",
+              "src": [
+                "/C:/Users/Nourh/Downloads/Test Scenarios - Test Scenarios.pdf"
+              ]
+            },
+            {
+              "key": "SuperAdminName",
+              "value": "NQA",
+              "type": "text"
+            },
+            {
+              "key": "SuperAdminEmail",
+              "value": "Nourhaonelnagar3@gmail.com",
+              "type": "text"
+            },
+            {
+              "key": "SuperAdminUserName",
+              "value": "NOU",
+              "type": "text"
+            },
+            {
+              "key": "SuperAdminPhone",
+              "value": "01111111111",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:5158/api/Company",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5158",
+          "path": [
+            "api",
+            "Company"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-012-Passenger attempts to create company admin",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_035y}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "FullName",
+              "value": "Qa Test",
+              "type": "text"
+            },
+            {
+              "key": "Email",
+              "value": "qa.test2@gmail.com",
+              "type": "text"
+            },
+            {
+              "key": "UserName",
+              "value": "QATest2",
+              "type": "text"
+            },
+            {
+              "key": "PhoneNumber",
+              "value": "0122222222",
+              "type": "text"
+            },
+            {
+              "key": "CompanyId",
+              "value": "1",
+              "type": "text"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:5158/api/Auth/register-admin",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5158",
+          "path": [
+            "api",
+            "Auth",
+            "register-admin"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-042 – Attempt Protected Operation with Unauthenticated Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5158/api/Company",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5158",
+          "path": [
+            "api",
+            "Company"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-048 – Profile-by-ID Access Without Authentication",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5158/api/Auth/admin/{d71dbcb6-d774-446c-b644-073afde601ba}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5158",
+          "path": [
+            "api",
+            "Auth",
+            "admin",
+            "{d71dbcb6-d774-446c-b644-073afde601ba}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-049-Change password with authenticated account",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{auth_secret_035y}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"currentPassword\": \"Passenger123!\",\r\n  \"newPassword\": \"NewPassword123!\",\r\n  \"confirmPassword\": \"NewPassword123!\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5158/api/Auth/change-password",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5158",
+          "path": [
+            "api",
+            "Auth",
+            "change-password"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-043-Company A attempts to access Company B data",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-041-Platform Owner views feedback/rating information",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "TC-020 – View Passenger Feedback for Company",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "auth_secret_0zhl",
+      "secret": true
+    },
+    {
+      "key": "auth_secret_035y",
+      "secret": true
+    }
+  ]
+}
